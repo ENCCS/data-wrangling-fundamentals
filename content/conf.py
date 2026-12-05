@@ -27,11 +27,11 @@ extensions = [
     "sphinx_rtd_theme_ext_color_contrast",
     "sphinx.ext.todo",
     # for `slides` function
-    "sphinx_revealjs",
+    # "sphinx_revealjs",
 ]
 
 # Reveal.js slide theme (options: black, white, league, beige, sky, night, serif, simple, solarized)
-revealjs_style_theme = "dracula"
+# revealjs_style_theme = "dracula"
 
 
 # Settings for myst_nb:
